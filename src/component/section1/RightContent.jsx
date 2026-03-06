@@ -3,8 +3,11 @@ import Rightcard from './Rightcard'
 
 const RightContent = () => {
   return (
-    <div className='h-full w-3/4 bg-green-400 p-5'>
+    <div className='h-full w-3/4  p-5 flex gap-5'>
       <Rightcard/>
+      <Rightcard/>
+      <Rightcard/>
+      
     </div>
   )
 }
